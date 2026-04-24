@@ -34,5 +34,8 @@ A modern, responsive weather application built with React and Tailwind CSS. This
 
 ## Installation and Setup
 Clone the repository:
+
+## Create by :
+Jerry INNOCENT | jerryinnocent123@gmail.com
 ```bash
 git clone <your-repository-url>
